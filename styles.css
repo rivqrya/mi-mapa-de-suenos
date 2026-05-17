@@ -1,0 +1,99 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Estilos del cuerpo */
+body {
+  font-family: 'Poppins', sans-serif;  /* Cambia 'Inter' por TU fuente */
+  background-color: #D5AC4E;          /* TU color de fondo principal */
+  color: #8B6220;                     /* TU color de texto */
+  line-height: 1.6;
+  padding: 20px;
+}
+
+/* Encabezado */
+header {
+  text-align: center;
+  padding: 40px 20px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+header h1 {
+  font-size: 40px;
+  font-weight: 700;
+  color: #720e07;                     /* TU color de acento */
+  margin-bottom: 12px;
+}
+
+.subtitulo {
+  font-size: 16px;
+  color: #555;
+}
+
+/* Contenedor principal con Flexbox */
+.lista-suenos {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 600px;
+  margin: 40px auto;
+}
+
+/* Card de cada sueño */
+.sueno {
+  background-color: #ffffff;
+  padding: 20px 24px;
+  border-radius: 12px;
+  border: 1px solid #e5e5e5;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.3s ease, border-color 0.3s ease, opacity 0.3s ease;
+
+}
+
+.sueno:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.sueno h2 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.sueno p {
+  font-size: 14px;
+  color: #666;
+}
+
+/* Pie de página */
+footer {
+  text-align: center;
+  padding: 40px 20px;
+  color: #ffffff;
+  font-size: 14px;
+}
+/* Ajustes para pantallas pequeñas (móvil) */
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 30px;
+  }
+
+  body {
+    padding: 10px;
+  }
+
+  .sueno {
+    padding: 16px 18px;
+  }
+}
+.contador {
+  margin-top: 12px;
+  font-size: 14px;
+  color: #16a34a;
+  font-weight: 700;
+}
